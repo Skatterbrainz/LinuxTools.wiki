@@ -1,18 +1,18 @@
 # 🐧 Linux Commands Reference Guide
 
 ## Table of Contents
-- [File System Operations](#file-system-operations)
-- [Navigation & Directory](#navigation--directory)
-- [File Permissions](#file-permissions)
-- [Search & Find](#search--find)
-- [Text Processing](#text-processing)
-- [Archive & Compression](#archive--compression)
-- [Network Operations](#network-operations)
-- [Process Management](#process-management)
-- [System Information](#system-information)
-- [Disk Usage & Management](#disk-usage--management)
-- [Package Management](#package-management)
-- [Environment & Variables](#environment--variables)
+- [File System Operations](#-file-system-operations)
+- [Navigation & Directory](#-navigation--directory)
+- [File Permissions](#-file-permissions)
+- [Search & Find](#-search--find)
+- [Text Processing](#-text-processing)
+- [Archive & Compression](#-archive--compression)
+- [Network Operations](#-network-operations)
+- [Process Management](#-process-management)
+- [System Information](#-system-information)
+- [Disk Usage & Management](#-disk-usage--management)
+- [Package Management](#-package-management)
+- [Environment & Variables](#-environment--variables)
 
 ## 📁 File System Operations
 
